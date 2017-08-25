@@ -5,3 +5,7 @@ Member of [JSONObject](https://github.com/IanWold/SpracheJSON/wiki/Class-Sprache
 # Summary
 
 Initializes a new JSONObject instance with no `Pairs`.
+
+```c#
+public JSONObject()
+```
