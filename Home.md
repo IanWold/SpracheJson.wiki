@@ -10,4 +10,6 @@ I've started documenting on 25 Aug 2017, and I don't know when it'll be done.
 
 # Classes
 
-...
+| Name | Description
+| --- | --- |
+| [`JSONObject`](https://github.com/IanWold/SpracheJSON/wiki/Class-SpracheJSON.JSONObject) | Represents a JSON "Object". |
