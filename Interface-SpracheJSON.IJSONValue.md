@@ -8,8 +8,8 @@ Interface for all JSON language constituents in the syntax tree for the JSON par
 
 | Name | Description |
 | --- | --- |
-| [`this[string]`]() | Allows string indexing of `JSONObject`. |
-| [`this[int]`]() | Allows indexing of `JSONArray`. |
+| [`this[string]`](https://github.com/IanWold/SpracheJSON/wiki/Property-SpracheJSON.IJSONValue%5Bstring%5D) | Allows string indexing of `JSONObject`. |
+| [`this[int]`](https://github.com/IanWold/SpracheJSON/wiki/Property-SpracheJSON.IJSONValue%5Bint%5D) | Allows indexing of `JSONArray`. |
 
 # Methods
 
