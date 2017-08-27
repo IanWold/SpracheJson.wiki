@@ -11,7 +11,7 @@ Represents a JSON "Object", a dictionary of `IJSONValue` objects.
 | Name | Description |
 | --- | --- |
 | [`JSONObject()`](https://github.com/IanWold/SpracheJSON/wiki/Constructor-SpracheJSON.JSONObject()) | Initializes a new JSONObject with no `Pairs`. |
-| [`JSONObject(IEnumerable<KeyValuePair<string, IJSONValue>>)`](https://github.com/IanWold/SpracheJSON/wiki/Constructor-SpracheJSON.JSONObject(IEnumerable-KeyValuePair-string,-IJSONValue--)) | Initializes a new JSONObject with the specified `Pairs`. |
+| [`JSONObject(IEnumerable<KeyValuePair<string, IJSONValue>>)`](https://github.com/IanWold/SpracheJSON/wiki/Constructor-SpracheJSON.JSONObject(IEnumerable-KeyValuePair-string,-JSONValue--)) | Initializes a new JSONObject with the specified `Pairs`. |
 
 ## Properties
 
