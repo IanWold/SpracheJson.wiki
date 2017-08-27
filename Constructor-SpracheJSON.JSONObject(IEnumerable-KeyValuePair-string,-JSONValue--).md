@@ -7,11 +7,11 @@ Member of [`JSONObject`](https://github.com/IanWold/SpracheJSON/wiki/Class-Sprac
 Initializes a new `JSONObject` instance with `Pairs` specified by an enumerable of `KeyValuePair` objects.
 
 ```c#
-public JSONObject(IEnumerable<KeyValuePair<string, JSONValue>> pairs)
+public JSONObject(IEnumerable<KeyValuePair<string, IJSONValue>> pairs)
 ```
 
 ## Arguments
 
 | Name | Type | Description |
 | --- | --- | --- |
-| `pairs` | `IEnumerable<KeyValuePair<string, JSONValue>>` | The key-value pairs to populate `Pairs`. |
+| `pairs` | `IEnumerable<KeyValuePair<string, IJSONValue>>` | The key-value pairs to populate `Pairs`. |
