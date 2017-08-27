@@ -1,6 +1,6 @@
 Lives at [SpracheJSON/SyntaxTree/JSONObject.cs](https://github.com/IanWold/SpracheJSON/blob/master/SpracheJSON/SyntaxTree/JSONObject.cs)
 
-Implements [`IJSONValue`]()
+Implements [`IJSONValue`](https://github.com/IanWold/SpracheJSON/wiki/Interface-SpracheJSON.IJSONValue)
 
 # Summary
 
