@@ -13,3 +13,9 @@ I've started documenting on 25 Aug 2017, and I don't know when it'll be done.
 | Name | Description
 | --- | --- |
 | [`JSONObject`](https://github.com/IanWold/SpracheJSON/wiki/Class-SpracheJSON.JSONObject) | Represents a JSON "Object". |
+
+# Interfaces
+
+| Name | Description
+| --- | --- |
+| [`IJSONValue`](https://github.com/IanWold/SpracheJSON/wiki/Interface-SpracheJSON.IJSONValue) | Interface for JSON language constituents. |
