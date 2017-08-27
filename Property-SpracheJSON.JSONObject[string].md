@@ -7,5 +7,5 @@ Member of [`JSONObject`](https://github.com/IanWold/SpracheJSON/wiki/Class-Sprac
 Provides direct access to `Pairs` property.
 
 ```c#
-public override JSONValue this[string key] { get; set; }
+public override IJSONValue this[string key] { get; set; }
 ```
