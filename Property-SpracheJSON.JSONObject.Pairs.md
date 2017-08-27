@@ -4,8 +4,8 @@ Member of [`JSONObject`](https://github.com/IanWold/SpracheJSON/wiki/Class-Sprac
 
 # Summary
 
-Contains all the key-value pairs of `JSONValue` objects belonging to the `JSONObject`.
+Contains all the key-value pairs of `IJSONValue` objects belonging to the `JSONObject`.
 
 ```c#
-public Dictionary<string, JSONValue> Pairs { get; set; }
+public Dictionary<string, IJSONValue> Pairs { get; set; }
 ```
