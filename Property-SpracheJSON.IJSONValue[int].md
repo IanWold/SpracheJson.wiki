@@ -1,4 +1,4 @@
-Lives at [SpracheJSON/SyntaxTree/IJSONValue.cs](https://github.com/IanWold/SpracheJSON/blob/master/SpracheJSON/SyntaxTree/IJSONValue.cs#L15)
+Lives at [SpracheJSON/SyntaxTree/IJSONValue.cs](https://github.com/IanWold/SpracheJSON/blob/master/SpracheJSON/SyntaxTree/IJSONValue.cs#L22)
 
 Member of [`JSONValue`](https://github.com/IanWold/SpracheJSON/wiki/Interface-SpracheJSON.IJSONValue)
 
