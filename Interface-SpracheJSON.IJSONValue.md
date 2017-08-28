@@ -11,7 +11,7 @@ Interface for all JSON language constituents in the syntax tree for the JSON par
 | [`this[string]`](https://github.com/IanWold/SpracheJSON/wiki/Property-SpracheJSON.IJSONValue%5Bstring%5D) | Allows string indexing of `JSONObject`. |
 | [`this[int]`](https://github.com/IanWold/SpracheJSON/wiki/Property-SpracheJSON.IJSONValue%5Bint%5D) | Allows indexing of `JSONArray`. |
 
-# Methods
+## Methods
 
 | Name | Description |
 | --- | --- |
