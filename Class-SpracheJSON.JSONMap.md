@@ -8,4 +8,4 @@ Provides functionality to map JSON onto matching objects. Target objects do not 
 
 | Name | Description |
 | --- | --- |
-| [`MapValue(Type, IJSONValue)`]() | Maps an `IJSONValue` object onto a new instance of `T`. |
+| [`MapValue(Type, IJSONValue)`](https://github.com/IanWold/SpracheJSON/wiki/Method-SpracheJSON.JSONMap.MapValue(type,-IJSONValue)) | Maps an `IJSONValue` object onto a new instance of `T`. |
