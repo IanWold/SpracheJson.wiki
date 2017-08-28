@@ -9,3 +9,10 @@ Maps an IJSONValue object onto a new instance of a specified type. The target ty
 ```c#
 public static object MapValue(Type T, IJSONValue toMap)
 ```
+
+## Arguments
+
+| Name | Type | Description |
+| --- | --- | --- |
+| `T` | `Type` | The type to map onto. |
+| `toMap` | `IJSONValue` | The JSON value to map. |
