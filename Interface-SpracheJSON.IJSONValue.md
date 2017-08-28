@@ -15,4 +15,4 @@ Interface for all JSON language constituents in the syntax tree for the JSON par
 
 | Name | Description |
 | --- | --- |
-| [`ToJSON()`]() | Returns a JSON representation of the object as a string. |
+| [`ToJSON()`](https://github.com/IanWold/SpracheJSON/wiki/Method-SpracheJSON.IJSONValue.ToJSON()) | Returns a JSON representation of the object as a string. |
