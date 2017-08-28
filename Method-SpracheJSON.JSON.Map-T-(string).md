@@ -4,7 +4,7 @@ Member of [`JSON`](https://github.com/IanWold/SpracheJSON/wiki/Class-SpracheJSON
 
 # Summary
 
-Parses a JSON string and maps the value onto a new instance of T.
+Parses a JSON string and maps the value onto a new instance of a specified type.
 
 ```c#
 public static T Map<T>(string toMap)
