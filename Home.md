@@ -16,7 +16,7 @@ I've started documenting on 25 Aug 2017, and I don't know when it'll be done.
 | --- | --- |
 | [`JSON`](https://github.com/IanWold/SpracheJSON/wiki/Class-SpracheJSON.JSON) | Provides methods to access all functionalities in the library. |
 | [`JSONMap`](https://github.com/IanWold/SpracheJSON/wiki/Class-SpracheJSON.JSONMap) | Maps JSON onto objects. |
-| [`JSONParser`]() | Parses a JSON string into `IJSONValue` objects. |
+| [`JSONParser`](https://github.com/IanWold/SpracheJSON/wiki/Class-SpracheJSON.JSONParser) | Parses a JSON string into `IJSONValue` objects. |
 | [`JSONSerializer`]() | Serializes objects into JSON. |
 
 ### [/SpracheJSON/SyntaxTree](https://github.com/IanWold/SpracheJSON/tree/master/SpracheJSON/SyntaxTree)
