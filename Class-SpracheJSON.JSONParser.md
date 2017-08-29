@@ -8,4 +8,4 @@ Provides functionality to parse a JSON string into a `JSONObject` object.
 
 | Name | Description |
 | --- | --- |
-| [`ParseJSON(string)`]() | Parses a JSON string. |
+| [`ParseJSON(string)`](https://github.com/IanWold/SpracheJSON/wiki/Method-SpracheJSON.JSONParser.ParseJSON(string)) | Parses a JSON string. |
