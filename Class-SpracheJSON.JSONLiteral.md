@@ -15,8 +15,8 @@ Represents a JSON literal value.
 
 | Name | Description |
 | --- | --- |
-| [`Value`]() | The value of the literal as a string. |
-| [`ValueType`]() | The JSON type of the value. |
+| [`Value`](https://github.com/IanWold/SpracheJSON/wiki/Property-SpracheJSON.JSONLiteral.Value) | The value of the literal as a string. |
+| [`ValueType`](https://github.com/IanWold/SpracheJSON/wiki/Property-SpracheJSON.JSONLiteral.ValueType) | The JSON type of the value. |
 
 ## Methods
 
