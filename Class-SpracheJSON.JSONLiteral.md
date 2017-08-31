@@ -22,6 +22,6 @@ Represents a JSON literal value.
 
 | Name | Description |
 | --- | --- |
-| [`Get()`]() | Gets the `Value` cast as the C# type corresponding to the `ValueType`. |
-| [`ToJSON()`]() | Returns a JSON representation of the object as a string. |
-| [`ToString()`]() | Returns `Value`. |
+| [`Get()`](https://github.com/IanWold/SpracheJSON/wiki/Method-SpracheJSON.JSONLiteral.Get()) | Gets the `Value` cast as the C# type corresponding to the `ValueType`. |
+| [`ToJSON()`](https://github.com/IanWold/SpracheJSON/wiki/Method-SpracheJSON.JSONLiteral.ToJSON()) | Returns a JSON representation of the object as a string. |
+| [`ToString()`](https://github.com/IanWold/SpracheJSON/wiki/Method-SpracheJSON.JSONLiteral.ToString()) | Returns `Value`. |
