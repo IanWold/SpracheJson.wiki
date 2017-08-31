@@ -1,14 +1,38 @@
-Welcome to the SpracheJSON wiki!
+Welcome to the SpracheJSON Wiki!
 
-I'm in the process of documenting this project to:
-* Demonstrate that I can; and to
-* Document this project
+Here lives MSDN-style documentation for all the classes and methods and properties and whatnot. In future, I hope to expand the documentation with examples and add a couple tutorials here.
 
-If you can (read: want to) add any information, particularly code examples, to this documentation, that would be neat! Otherwise you'll have to suffer with my MSDN-style description of everything you'd know if you took half an hour to read the code. Ultimately, I hope it'll serve as a suitable reference if you need to check something up real quick.
+# Getting Started
 
-I've started documenting on 25 Aug 2017, and I don't know when it'll be done.
+Getting started with SpracheJSON is very simple. Just get a copy of the library and jump in! Refer to the docs (below) if you have questions about the structures.
 
-## Classes
+## Getting a Copy
+
+### Download & Build
+
+It's all here on GitHub! You'll need Visual Studio (I think any flavor will do?). VS just *works* so you shouldn't need much instruction here. And, if you're using this library, your project is probably in VS to begin with.
+
+That said, if you're feeling up to it, you can use:
+
+### NuGet
+
+Package Manager:
+
+```
+Install-Package SpracheJSON -Version 1.0.0
+```
+
+.NET CLI:
+
+```
+dotnet add package SpracheJSON --version 1.0.0
+```
+
+You can visit the page on the [NuGet Gallery](https://www.nuget.org/packages/SpracheJSON/) too.
+
+# Docs
+
+### Classes
 
 | Name | Description |
 | --- | --- |
@@ -18,7 +42,7 @@ I've started documenting on 25 Aug 2017, and I don't know when it'll be done.
 | [`JSONObject`](https://github.com/IanWold/SpracheJSON/wiki/Class-SpracheJSON.JSONObject) | Represents a JSON "object". |
 | [`LiteralType`](https://github.com/IanWold/SpracheJSON/wiki/Enum-LiteralType) | Enum specifies types of JSON literal values. |
 
-## Interfaces
+### Interfaces
 
 | Name | Description |
 | --- | --- |
