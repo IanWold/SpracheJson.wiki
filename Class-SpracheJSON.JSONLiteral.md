@@ -1,0 +1,27 @@
+Lives at [SpracheJSON/SyntaxTree/JSONLiteral.cs](https://github.com/IanWold/SpracheJSON/blob/master/SpracheJSON/SyntaxTree/JSONLiteral.cs)
+
+# Summary
+
+Represents a JSON literal value.
+
+## Constructors
+
+| Name | Description |
+| --- | --- |
+| [`JSONLiteral(LiteralType)`]() | Initializes a new `JSONLiteral` with the specified type and no value. |
+| [`JSONLiteral(string, LiteralType)`]() | Initializes a new `JSONLiteral` with the specified type and value as a `string`. |
+
+## Properties
+
+| Name | Description |
+| --- | --- |
+| [`Value`]() | The value of the literal as a string. |
+| [`ValueType`]() | The JSON type of the value. |
+
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [`Get()`]() | Gets the `Value` cast as the C# type corresponding to the `ValueType`. |
+| [`ToJSON()`]() | Returns a JSON representation of the object as a string. |
+| [`ToString()`]() | Returns `Value`. |
