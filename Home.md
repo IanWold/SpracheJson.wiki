@@ -14,7 +14,7 @@ I've started documenting on 25 Aug 2017, and I don't know when it'll be done.
 | --- | --- |
 | [`JSON`](https://github.com/IanWold/SpracheJSON/wiki/Class-SpracheJSON.JSON) | Provides methods to access all functionalities in the library. |
 | [`JSONArray`](https://github.com/IanWold/SpracheJSON/wiki/Class-SpracheJSON.JSONArray) | Represents a JSON "array". |
-| [`JSONLiteral`]() | Represents a JSON "literal". |
+| [`JSONLiteral`](https://github.com/IanWold/SpracheJSON/wiki/Class-SpracheJSON.JSONLiteral) | Represents a JSON "literal". |
 | [`JSONObject`](https://github.com/IanWold/SpracheJSON/wiki/Class-SpracheJSON.JSONObject) | Represents a JSON "object". |
 | [`LiteralType`](https://github.com/IanWold/SpracheJSON/wiki/Enum-LiteralType) | Enum specifies types of JSON literal values. |
 
