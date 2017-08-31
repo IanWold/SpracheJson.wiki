@@ -8,8 +8,8 @@ Represents a JSON literal value.
 
 | Name | Description |
 | --- | --- |
-| [`JSONLiteral(LiteralType)`]() | Initializes a new `JSONLiteral` with the specified type and no value. |
-| [`JSONLiteral(string, LiteralType)`]() | Initializes a new `JSONLiteral` with the specified type and value as a `string`. |
+| [`JSONLiteral(LiteralType)`](https://github.com/IanWold/SpracheJSON/wiki/Constructor-SpracheJSON.JSONLiteral(LiteralType)) | Initializes a new `JSONLiteral` with the specified type and no value. |
+| [`JSONLiteral(string, LiteralType)`](https://github.com/IanWold/SpracheJSON/wiki/Constructor-SpracheJSON.JSONLiteral(string,-LiteralType)) | Initializes a new `JSONLiteral` with the specified type and value as a `string`. |
 
 ## Properties
 
